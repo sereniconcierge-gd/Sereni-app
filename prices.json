@@ -1,1 +1,1208 @@
-{"v":1,"svc":[{"id":"bqvvjpu","cat":"Grocery & Personal Shopping","n":"Small, 1–10 items","p":80,"f":"","u":""},{"id":"blm5r53","cat":"Grocery & Personal Shopping","n":"Medium, 11–25 items","p":90,"f":"","u":""},{"id":"bzwfnc0","cat":"Grocery & Personal Shopping","n":"Large, 26–40 items","p":100,"f":"","u":""},{"id":"b1x6peqv","cat":"Grocery & Personal Shopping","n":"Extra large, 41+ items","p":120,"f":"s","u":""},{"id":"b1yur8fz","cat":"Grocery & Personal Shopping","n":"Online shopping","p":120,"f":"","u":""},{"id":"bwqf1jm","cat":"Grocery & Personal Shopping","n":"Online, clearance + pickup & delivery","p":150,"f":"","u":""},{"id":"bdody3b","cat":"Grocery & Personal Shopping","n":"Personal items shopping / outsourcing","p":120,"f":"s","u":""},{"id":"bflskl7","cat":"Transportation","n":"General, one-way","p":40,"f":"","u":""},{"id":"bj4o0","cat":"Transportation","n":"General, round trip","p":80,"f":"","u":""},{"id":"b57uqx3","cat":"Transportation","n":"Pickup and drop-off only","p":60,"f":"","u":""},{"id":"b16uure3","cat":"Transportation","n":"Airport transfer, 1–3 passengers","p":70,"f":"","u":""},{"id":"b149k5d7","cat":"Transportation","n":"Airport transfer, 4–6 passengers","p":90,"f":"","u":""},{"id":"b1eg01s9","cat":"Kids Activities / Appointment Support","n":"Appointment accompaniment & support","p":30,"f":"","u":"/hr"},{"id":"bnnshn6","cat":"Kids Activities / Appointment Support","n":"After-hours appointment support","p":30,"f":"","u":"/hr"},{"id":"b1ptnl2h","cat":"Kids Activities / Appointment Support","n":"Child activity assistance","p":0,"f":"m","u":""},{"id":"b1en8tc7","cat":"Kids Activities / Appointment Support","n":"Kid Pick Up & Drop-off Only (1–2 kids)","p":70,"f":"","u":""},{"id":"b5npn08","cat":"Kids Activities / Appointment Support","n":"Kid Pick Up & Drop-off Only, recurring 1 week or more (1–2 kids, per day)","p":50,"f":"","u":"/day"},{"id":"bi57xx2","cat":"Kids Activities / Appointment Support","n":"After-school kid sitting near you (1–2 kids)","p":90,"f":"","u":""},{"id":"bn9u78p","cat":"Kids Activities / Appointment Support","n":"After-school kid sitting near you, recurring 1 week or more (1–2 kids, per day)","p":70,"f":"","u":"/day"},{"id":"b1on5f5h","cat":"Small Business Assistance & Support","n":"Administrative recruitment (daily rate)","p":100,"f":"r","u":"/day"},{"id":"bxjc5jw","cat":"Small Business Assistance & Support","n":"Administrative placement fee","p":200,"f":"","u":""},{"id":"b19pbu46","cat":"Small Business Assistance & Support","n":"Administrative urgent recruitment fee","p":50,"f":"","u":""},{"id":"bikqvb9","cat":"Small Business Assistance & Support","n":"Personal assistant recruitment (daily rate)","p":120,"f":"r","u":"/day"},{"id":"b1r70qy4","cat":"Small Business Assistance & Support","n":"Personal assistant placement fee","p":200,"f":"","u":""},{"id":"banfwp2","cat":"Small Business Assistance & Support","n":"Personal assistant urgent recruitment fee","p":80,"f":"","u":""},{"id":"b37tbo2","cat":"Small Business Assistance & Support","n":"Construction helper recruitment (daily rate)","p":80,"f":"","u":"/day"},{"id":"bbk778b","cat":"Small Business Assistance & Support","n":"Construction helper placement fee","p":100,"f":"","u":""},{"id":"b16vqg9j","cat":"Small Business Assistance & Support","n":"Mason recruitment (daily rate)","p":150,"f":"","u":"/day"},{"id":"b77dym6","cat":"Small Business Assistance & Support","n":"Mason placement fee","p":100,"f":"","u":""},{"id":"b99wp6p","cat":"Small Business Assistance & Support","n":"Carpenter recruitment (daily rate)","p":150,"f":"","u":"/day"},{"id":"b9xck14","cat":"Small Business Assistance & Support","n":"Carpenter placement fee","p":100,"f":"","u":""},{"id":"bflmth8","cat":"Small Business Assistance & Support","n":"Painter recruitment (daily rate)","p":150,"f":"","u":"/day"},{"id":"btz9fhx","cat":"Small Business Assistance & Support","n":"Painter placement fee","p":100,"f":"","u":""},{"id":"bo3zscv","cat":"Small Business Assistance & Support","n":"Tiler recruitment (daily rate)","p":150,"f":"","u":"/day"},{"id":"bx404bq","cat":"Small Business Assistance & Support","n":"Tiler placement fee","p":100,"f":"","u":""},{"id":"b16pcyvg","cat":"Small Business Assistance & Support","n":"Document preparation & management","p":60,"f":"r","u":""},{"id":"b4a9h57","cat":"Small Business Assistance & Support","n":"Data entry","p":30,"f":"","u":"/hr"},{"id":"bnxgug6","cat":"Small Business Assistance & Support","n":"Correspondence writing/editing","p":60,"f":"","u":"/doc"},{"id":"bilozz7","cat":"Small Business Assistance & Support","n":"Social media management","p":600,"f":"","u":"/month"},{"id":"b3349rk","cat":"Small Business Assistance & Support","n":"Email management","p":70,"f":"","u":"/day"},{"id":"bl8l44a","cat":"Small Business Assistance & Support","n":"Virtual assistant","p":200,"f":"","u":"/day"},{"id":"bve92no","cat":"Small Business Assistance & Support","n":"Business errands","p":50,"f":"s","u":""},{"id":"b12vr26e","cat":"Home & Lifestyle Assistance","n":"Light housekeeping","p":40,"f":"","u":"/hr"},{"id":"b1csr6nl","cat":"Home & Lifestyle Assistance","n":"Laundry coordination","p":90,"f":"","u":""},{"id":"bmmhpsa","cat":"Home & Lifestyle Assistance","n":"Laundry pickup","p":30,"f":"","u":"/movement"},{"id":"b7kpmhh","cat":"Home & Lifestyle Assistance","n":"Laundry drop-off","p":30,"f":"","u":"/movement"},{"id":"biwrp78","cat":"Home & Lifestyle Assistance","n":"Laundry return","p":30,"f":"","u":"/movement"},{"id":"bav9d54","cat":"Home & Lifestyle Assistance","n":"Grocery stocking / restocking","p":50,"f":"","u":"/visit"},{"id":"b1k10tg1","cat":"Home & Lifestyle Assistance","n":"Service vendor coordination","p":50,"f":"","u":""},{"id":"b1e9bi4e","cat":"Home & Lifestyle Assistance","n":"Small-yard cleaning","p":180,"f":"","u":""},{"id":"b1rzfcgs","cat":"Home & Lifestyle Assistance","n":"Large-yard cleaning","p":250,"f":"","u":""},{"id":"b11b0sul","cat":"Home & Lifestyle Assistance","n":"Pressure-washing coordination","p":200,"f":"","u":""},{"id":"b1pfvudq","cat":"Neighborhood & Waste Assistance","n":"Bin-to-roadside","p":20,"f":"","u":""},{"id":"b5uy61d","cat":"Neighborhood & Waste Assistance","n":"Bin washing / cleaning","p":20,"f":"","u":""},{"id":"b1085ovz","cat":"Special Occasions & Event Coordination","n":"Decoration assistance","p":300,"f":"s","u":""},{"id":"b1cru58","cat":"Special Occasions & Event Coordination","n":"Full décor setup","p":2000,"f":"","u":""},{"id":"bfp651x","cat":"Special Occasions & Event Coordination","n":"Catering coordination, meals","p":30,"f":"","u":"/plate"},{"id":"b1sq7fq9","cat":"Special Occasions & Event Coordination","n":"Catering coordination, pastries","p":20,"f":"","u":"/plate"},{"id":"bljggei","cat":"Special Occasions & Event Coordination","n":"Desserts","p":10,"f":"","u":"/piece or slice"},{"id":"b1fsv4ad","cat":"Special Occasions & Event Coordination","n":"Local juices","p":20,"f":"","u":"/litre"},{"id":"b14er7gw","cat":"Special Occasions & Event Coordination","n":"Vendor coordination","p":500,"f":"","u":""},{"id":"b18ullv0","cat":"Special Occasions & Event Coordination","n":"Day-of coordination","p":500,"f":"","u":""},{"id":"byuwb4c","cat":"Special Occasions & Event Coordination","n":"Week-of coordination","p":1350,"f":"","u":""},{"id":"x1796040000001","cat":"Special Occasions & Event Coordination","n":"Month-of coordination, Essential","p":1000,"f":"","u":"","i":"A planning timeline and checklist\nWeekly check-ins with you\nCoordination of up to 3 vendors\nConfirmations in the final week\nEvent-day coordination is not included\nVenue, vendor, catering, décor and cleanup costs are paid by the client and are not included."},{"id":"x1796040000002","cat":"Special Occasions & Event Coordination","n":"Month-of coordination, Plus","p":2000,"f":"","u":"","i":"Everything in Essential\nUp to 6 vendors coordinated\nDécor planning and sourcing\nGuest and RSVP tracking\nRun-of-show schedule\nDay-of coordination: one coordinator, up to 8 hours\n2 ushers for those hours\nVenue, vendor, catering, décor and cleanup costs are paid by the client and are not included."},{"id":"be60yxs","cat":"Special Occasions & Event Coordination","n":"Month-of coordination, Signature","p":3000,"f":"","u":"","i":"Everything in Plus\nNo vendor limit\nMC arrangements\nUp to 3 ushers for the full event\nPost-event wrap-up: confirming vendors have collected their items, checking final vendor accounts and a short summary of the event\nVenue, vendor, catering, décor and cleanup costs are paid by the client and are not included."},{"id":"bsibk3f","cat":"Special Occasions & Event Coordination","n":"MC services","p":600,"f":"","u":""},{"id":"beri92m","cat":"Special Occasions & Event Coordination","n":"Event cleanup, small, pre-event","p":300,"f":"","u":""},{"id":"b1503k8h","cat":"Special Occasions & Event Coordination","n":"Event cleanup, small, post-event","p":450,"f":"","u":""},{"id":"b1b2u3v0","cat":"Special Occasions & Event Coordination","n":"Event cleanup, medium, pre-event","p":500,"f":"","u":""},{"id":"bdh4ixf","cat":"Special Occasions & Event Coordination","n":"Event cleanup, medium, post-event","p":780,"f":"","u":""},{"id":"bn3te8c","cat":"Special Occasions & Event Coordination","n":"Event cleanup, large, pre-event","p":700,"f":"","u":""},{"id":"bqmc2ab","cat":"Special Occasions & Event Coordination","n":"Event cleanup, large, post-event","p":1000,"f":"","u":""},{"id":"b1eyntsk","cat":"Special Occasions & Event Coordination","n":"Event cleanup, very large, pre-event","p":1100,"f":"","u":""},{"id":"b1c0l26j","cat":"Special Occasions & Event Coordination","n":"Event cleanup, very large, post-event","p":1300,"f":"","u":""},{"id":"bg7jmgw","cat":"Special Occasions & Event Coordination","n":"Event personnel","p":200,"f":"","u":""},{"id":"b3815fb","cat":"Pickup & Delivery","n":"Prescription / medication pickup","p":50,"f":"","u":""},{"id":"b1wo7ump","cat":"Pickup & Delivery","n":"Meal pickup and delivery","p":50,"f":"","u":""},{"id":"b3chekk","cat":"Pickup & Delivery","n":"Standard document pickup/delivery","p":65,"f":"","u":""},{"id":"b1wsr08i","cat":"Pickup & Delivery","n":"Small package","p":65,"f":"","u":""},{"id":"b11j0u6o","cat":"Pickup & Delivery","n":"Medium package","p":75,"f":"","u":""},{"id":"b11j1jrk","cat":"Pickup & Delivery","n":"Large package","p":85,"f":"","u":""},{"id":"b1xlwdd8","cat":"Pickup & Delivery","n":"Trucking","p":100,"f":"s","u":""},{"id":"bh9z916","cat":"Senior Assistance & Companionship","n":"Wellness visits","p":60,"f":"","u":""},{"id":"b1o176gw","cat":"Senior Assistance & Companionship","n":"Companionship check-in, base","p":80,"f":"","u":""},{"id":"b490dqt","cat":"Senior Assistance & Companionship","n":"Companionship, additional time","p":30,"f":"","u":"/hr"},{"id":"bk9qdj0","cat":"Senior Assistance & Companionship","n":"Home assistance, 1–3 hrs","p":80,"f":"","u":"/hr"},{"id":"x1795101006881","cat":"Senior Assistance & Companionship","n":"In-Home Senior Care Service","p":0,"f":"m","u":""},{"id":"bxgsvoi","cat":"Senior Assistance & Companionship","n":"Half-day, up to 4hrs","p":160,"f":"","u":""},{"id":"btsobn8","cat":"Senior Assistance & Companionship","n":"Full day, up to 8hrs","p":220,"f":"","u":""},{"id":"bmeqm2x","cat":"Senior Assistance & Companionship","n":"Appointment accompaniment","p":80,"f":"","u":"/hr"},{"id":"b1i9aa40","cat":"Senior Assistance & Companionship","n":"Bill payment","p":80,"f":"","u":""},{"id":"b10b3toa","cat":"Senior Assistance & Companionship","n":"Recurring, 2+ weeks","p":200,"f":"","u":"/day"},{"id":"b3avfrm","cat":"Senior Assistance & Companionship","n":"Family update report (per week)","p":50,"f":"","u":""},{"id":"b1q65bg","cat":"Senior Assistance & Companionship","n":"Laundry pickup","p":30,"f":"","u":"/movement"},{"id":"b64sj3n","cat":"Senior Assistance & Companionship","n":"Laundry drop-off","p":30,"f":"","u":"/movement"},{"id":"br1qia","cat":"Senior Assistance & Companionship","n":"Laundry return","p":30,"f":"","u":"/movement"},{"id":"b1y2ibyb","cat":"Destination Hair Care & Grooming","n":"Hair wash","p":100,"f":"","u":""},{"id":"b5bubux","cat":"Destination Hair Care & Grooming","n":"Scalp exfoliation only","p":80,"f":"","u":""},{"id":"bmrkjxa","cat":"Destination Hair Care & Grooming","n":"Scalp care package","p":250,"f":"","u":""},{"id":"b1fedrew","cat":"Destination Hair Care & Grooming","n":"Braiding with extensions","p":150,"f":"r","u":""},{"id":"b6tj4wv","cat":"Destination Hair Care & Grooming","n":"Protective styling","p":100,"f":"","u":""},{"id":"buopxfs","cat":"Destination Hair Care & Grooming","n":"Children’s natural braiding","p":50,"f":"","u":""},{"id":"bjpsswz","cat":"Destination Hair Care & Grooming","n":"Haircut, children and adults","p":80,"f":"r","u":""},{"id":"byjfmtz","cat":"Destination Hair Care & Grooming","n":"Basic detangling","p":50,"f":"","u":""},{"id":"b46of3o","cat":"Destination Hair Care & Grooming","n":"Wash with deep conditioning","p":150,"f":"","u":""},{"id":"by8nk0b","cat":"Visitor & Relocation Assistance","n":"Accommodation search and booking service","p":150,"f":"","u":""},{"id":"b1kak5z8","cat":"Visitor & Relocation Assistance","n":"Local orientation","p":200,"f":"","u":""},{"id":"b1mov3qs","cat":"Visitor & Relocation Assistance","n":"Relocation package includes accommodation search, booking, grocery and essentials shopping & stocking, and airport pickup","p":400,"f":"","u":""},{"id":"bi4yv5o","cat":"Visitor & Relocation Assistance","n":"In-island moving","p":200,"f":"s","u":"depends on weight"},{"id":"b121d19p","cat":"Visitor & Relocation Assistance","n":"In-island moving, with packing assistance","p":350,"f":"","u":""},{"id":"b1fmuuge","cat":"Meal Prep Services","n":"Basic package, 5–7 meals","p":395,"f":"","u":""},{"id":"b1u4uzhw","cat":"Meal Prep Services","n":"Standard package, 8–10 meals","p":430,"f":"","u":""},{"id":"b18yy19k","cat":"Meal Prep Services","n":"Premium package, 11–14 meals","p":500,"f":"","u":""},{"id":"b1ax1rx5","cat":"Meal Prep Services","n":"Custom package, 15+ meals","p":0,"f":"m","u":""},{"id":"bh6k6mu","cat":"Meal Prep Services","n":"Prepared menu meal","p":30,"f":"","u":""},{"id":"b44yj5z","cat":"Meal Prep Services","n":"Healthy snacks","p":0,"f":"m","u":""},{"id":"b1ezhhpz","cat":"Meal Prep Services","n":"Natural juices","p":0,"f":"m","u":""},{"id":"b2r2bvc","cat":"Meal Prep Services","n":"Desserts of the day","p":0,"f":"m","u":""},{"id":"b1npsrhb","cat":"Errand Services","n":"Ministry run","p":50,"f":"","u":""},{"id":"bwow9au","cat":"Errand Services","n":"Shipping errands","p":120,"f":"","u":""},{"id":"bbuorhn","cat":"Errand Services","n":"Pickup and shipment service","p":165,"f":"","u":""},{"id":"bc211h7","cat":"Custom Requests & Personalized Errands","n":"Custom request","p":0,"f":"m","u":""},{"id":"b1ogu280","cat":"Custom Requests & Personalized Errands","n":"Personalized errand service","p":0,"f":"m","u":""},{"id":"bnosgfy","cat":"Package Deals","n":"Home Essentials","p":100,"f":"","u":""},{"id":"bkow0wv","cat":"Package Deals","n":"Grocery & Put-Away","p":160,"f":"","u":""},{"id":"bm5babu","cat":"Package Deals","n":"Busy Household","p":110,"f":"","u":""},{"id":"b1fmltm1","cat":"Package Deals","n":"Errand Convenience","p":115,"f":"","u":""},{"id":"b1jsndyd","cat":"Package Deals","n":"Senior Peace of Mind","p":110,"f":"","u":""},{"id":"b1bf896y","cat":"Package Deals","n":"Visitor Welcome","p":350,"f":"","u":""},{"id":"b1sk176y","cat":"Package Deals","n":"Move-In Essentials","p":360,"f":"","u":""},{"id":"br31nfd","cat":"Package Deals","n":"Meal Prep Starter","p":395,"f":"","u":""},{"id":"b1n5z8c4","cat":"Package Deals","n":"Meal Prep Plus","p":430,"f":"","u":""}],"add":[{"i":8,"n":"Same-day service","p":20,"u":"/job"},{"i":9,"n":"After-hours service","p":30,"u":"/job"}],"cfg":{"z":{"1":0,"2":10,"3":15,"4":25,"5":40},"z5pd":150,"step":5,"fixedM":["PayPal","Subscription PayPal"],"pctM":["PayPal","Subscription PayPal","Bank Transfer"],"fixed":13,"pct":2.2,"cod":150,"areas":{"New Westerhall":4}},"rates":{"US":2.67,"USB":2.67,"USC":2.67,"CA":1.2,"GB":3},"at":"2026-11-30T10:23:36.643Z"}
+{
+ "v": 1,
+ "svc": [
+  {
+   "id": "bqvvjpu",
+   "cat": "Grocery & Personal Shopping",
+   "n": "Small, 1–10 items",
+   "p": 80,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "blm5r53",
+   "cat": "Grocery & Personal Shopping",
+   "n": "Medium, 11–25 items",
+   "p": 90,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "bzwfnc0",
+   "cat": "Grocery & Personal Shopping",
+   "n": "Large, 26–40 items",
+   "p": 100,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "b1x6peqv",
+   "cat": "Grocery & Personal Shopping",
+   "n": "Extra large, 41+ items",
+   "p": 120,
+   "f": "s",
+   "u": ""
+  },
+  {
+   "id": "b1yur8fz",
+   "cat": "Grocery & Personal Shopping",
+   "n": "Online shopping",
+   "p": 120,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "bwqf1jm",
+   "cat": "Grocery & Personal Shopping",
+   "n": "Online, clearance + pickup & delivery",
+   "p": 150,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "bdody3b",
+   "cat": "Grocery & Personal Shopping",
+   "n": "Personal items shopping / outsourcing",
+   "p": 120,
+   "f": "s",
+   "u": ""
+  },
+  {
+   "id": "bflskl7",
+   "cat": "Transportation",
+   "n": "General, one-way",
+   "p": 40,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "bj4o0",
+   "cat": "Transportation",
+   "n": "General, round trip",
+   "p": 80,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "b57uqx3",
+   "cat": "Transportation",
+   "n": "Pickup and drop-off only",
+   "p": 60,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "b16uure3",
+   "cat": "Transportation",
+   "n": "Airport transfer, 1–3 passengers",
+   "p": 70,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "b149k5d7",
+   "cat": "Transportation",
+   "n": "Airport transfer, 4–6 passengers",
+   "p": 90,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "b1eg01s9",
+   "cat": "Kids Activities / Appointment Support",
+   "n": "Appointment accompaniment & support",
+   "p": 30,
+   "f": "",
+   "u": "/hr"
+  },
+  {
+   "id": "bnnshn6",
+   "cat": "Kids Activities / Appointment Support",
+   "n": "After-hours appointment support",
+   "p": 30,
+   "f": "",
+   "u": "/hr"
+  },
+  {
+   "id": "b1ptnl2h",
+   "cat": "Kids Activities / Appointment Support",
+   "n": "Child activity assistance",
+   "p": 0,
+   "f": "m",
+   "u": ""
+  },
+  {
+   "id": "b1en8tc7",
+   "cat": "Kids Activities / Appointment Support",
+   "n": "Kid Pick Up & Drop-off Only (1–2 kids)",
+   "p": 70,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "b5npn08",
+   "cat": "Kids Activities / Appointment Support",
+   "n": "Kid Pick Up & Drop-off Only, recurring 1 week or more (1–2 kids, per day)",
+   "p": 50,
+   "f": "",
+   "u": "/day"
+  },
+  {
+   "id": "bi57xx2",
+   "cat": "Kids Activities / Appointment Support",
+   "n": "After-school kid sitting near you (1–2 kids)",
+   "p": 90,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "bn9u78p",
+   "cat": "Kids Activities / Appointment Support",
+   "n": "After-school kid sitting near you, recurring 1 week or more (1–2 kids, per day)",
+   "p": 70,
+   "f": "",
+   "u": "/day"
+  },
+  {
+   "id": "b1on5f5h",
+   "cat": "Small Business Assistance & Support",
+   "n": "Administrative recruitment (daily rate)",
+   "p": 100,
+   "f": "r",
+   "u": "/day"
+  },
+  {
+   "id": "bxjc5jw",
+   "cat": "Small Business Assistance & Support",
+   "n": "Administrative placement fee",
+   "p": 200,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "b19pbu46",
+   "cat": "Small Business Assistance & Support",
+   "n": "Administrative urgent recruitment fee",
+   "p": 50,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "bikqvb9",
+   "cat": "Small Business Assistance & Support",
+   "n": "Personal assistant recruitment (daily rate)",
+   "p": 120,
+   "f": "r",
+   "u": "/day"
+  },
+  {
+   "id": "b1r70qy4",
+   "cat": "Small Business Assistance & Support",
+   "n": "Personal assistant placement fee",
+   "p": 200,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "banfwp2",
+   "cat": "Small Business Assistance & Support",
+   "n": "Personal assistant urgent recruitment fee",
+   "p": 80,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "b37tbo2",
+   "cat": "Small Business Assistance & Support",
+   "n": "Construction helper recruitment (daily rate)",
+   "p": 80,
+   "f": "",
+   "u": "/day"
+  },
+  {
+   "id": "bbk778b",
+   "cat": "Small Business Assistance & Support",
+   "n": "Construction helper placement fee",
+   "p": 100,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "b16vqg9j",
+   "cat": "Small Business Assistance & Support",
+   "n": "Mason recruitment (daily rate)",
+   "p": 150,
+   "f": "",
+   "u": "/day"
+  },
+  {
+   "id": "b77dym6",
+   "cat": "Small Business Assistance & Support",
+   "n": "Mason placement fee",
+   "p": 100,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "b99wp6p",
+   "cat": "Small Business Assistance & Support",
+   "n": "Carpenter recruitment (daily rate)",
+   "p": 150,
+   "f": "",
+   "u": "/day"
+  },
+  {
+   "id": "b9xck14",
+   "cat": "Small Business Assistance & Support",
+   "n": "Carpenter placement fee",
+   "p": 100,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "bflmth8",
+   "cat": "Small Business Assistance & Support",
+   "n": "Painter recruitment (daily rate)",
+   "p": 150,
+   "f": "",
+   "u": "/day"
+  },
+  {
+   "id": "btz9fhx",
+   "cat": "Small Business Assistance & Support",
+   "n": "Painter placement fee",
+   "p": 100,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "bo3zscv",
+   "cat": "Small Business Assistance & Support",
+   "n": "Tiler recruitment (daily rate)",
+   "p": 150,
+   "f": "",
+   "u": "/day"
+  },
+  {
+   "id": "bx404bq",
+   "cat": "Small Business Assistance & Support",
+   "n": "Tiler placement fee",
+   "p": 100,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "b16pcyvg",
+   "cat": "Small Business Assistance & Support",
+   "n": "Document preparation & management",
+   "p": 60,
+   "f": "r",
+   "u": ""
+  },
+  {
+   "id": "b4a9h57",
+   "cat": "Small Business Assistance & Support",
+   "n": "Data entry",
+   "p": 30,
+   "f": "",
+   "u": "/hr"
+  },
+  {
+   "id": "bnxgug6",
+   "cat": "Small Business Assistance & Support",
+   "n": "Correspondence writing/editing",
+   "p": 60,
+   "f": "",
+   "u": "/doc"
+  },
+  {
+   "id": "bilozz7",
+   "cat": "Small Business Assistance & Support",
+   "n": "Social media management",
+   "p": 600,
+   "f": "",
+   "u": "/month"
+  },
+  {
+   "id": "b3349rk",
+   "cat": "Small Business Assistance & Support",
+   "n": "Email management",
+   "p": 70,
+   "f": "",
+   "u": "/day"
+  },
+  {
+   "id": "bl8l44a",
+   "cat": "Small Business Assistance & Support",
+   "n": "Virtual assistant",
+   "p": 200,
+   "f": "",
+   "u": "/day"
+  },
+  {
+   "id": "bve92no",
+   "cat": "Small Business Assistance & Support",
+   "n": "Business errands",
+   "p": 50,
+   "f": "s",
+   "u": ""
+  },
+  {
+   "id": "b12vr26e",
+   "cat": "Home & Lifestyle Assistance",
+   "n": "Light housekeeping",
+   "p": 40,
+   "f": "",
+   "u": "/hr"
+  },
+  {
+   "id": "b1csr6nl",
+   "cat": "Home & Lifestyle Assistance",
+   "n": "Laundry coordination",
+   "p": 90,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "bmmhpsa",
+   "cat": "Home & Lifestyle Assistance",
+   "n": "Laundry pickup",
+   "p": 30,
+   "f": "",
+   "u": "/movement"
+  },
+  {
+   "id": "b7kpmhh",
+   "cat": "Home & Lifestyle Assistance",
+   "n": "Laundry drop-off",
+   "p": 30,
+   "f": "",
+   "u": "/movement"
+  },
+  {
+   "id": "biwrp78",
+   "cat": "Home & Lifestyle Assistance",
+   "n": "Laundry return",
+   "p": 30,
+   "f": "",
+   "u": "/movement"
+  },
+  {
+   "id": "bav9d54",
+   "cat": "Home & Lifestyle Assistance",
+   "n": "Grocery stocking / restocking",
+   "p": 50,
+   "f": "",
+   "u": "/visit"
+  },
+  {
+   "id": "b1k10tg1",
+   "cat": "Home & Lifestyle Assistance",
+   "n": "Service vendor coordination",
+   "p": 50,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "b1e9bi4e",
+   "cat": "Home & Lifestyle Assistance",
+   "n": "Small-yard cleaning",
+   "p": 180,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "b1rzfcgs",
+   "cat": "Home & Lifestyle Assistance",
+   "n": "Large-yard cleaning",
+   "p": 250,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "b11b0sul",
+   "cat": "Home & Lifestyle Assistance",
+   "n": "Pressure-washing coordination",
+   "p": 200,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "b1pfvudq",
+   "cat": "Neighborhood & Waste Assistance",
+   "n": "Bin-to-roadside",
+   "p": 20,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "b5uy61d",
+   "cat": "Neighborhood & Waste Assistance",
+   "n": "Bin washing / cleaning",
+   "p": 20,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "b1085ovz",
+   "cat": "Special Occasions & Event Coordination",
+   "n": "Decoration assistance",
+   "p": 300,
+   "f": "s",
+   "u": ""
+  },
+  {
+   "id": "b1cru58",
+   "cat": "Special Occasions & Event Coordination",
+   "n": "Full décor setup",
+   "p": 2000,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "bfp651x",
+   "cat": "Special Occasions & Event Coordination",
+   "n": "Catering coordination, meals",
+   "p": 30,
+   "f": "",
+   "u": "/plate"
+  },
+  {
+   "id": "b1sq7fq9",
+   "cat": "Special Occasions & Event Coordination",
+   "n": "Catering coordination, pastries",
+   "p": 20,
+   "f": "",
+   "u": "/plate"
+  },
+  {
+   "id": "bljggei",
+   "cat": "Special Occasions & Event Coordination",
+   "n": "Desserts",
+   "p": 10,
+   "f": "",
+   "u": "/piece or slice"
+  },
+  {
+   "id": "b1fsv4ad",
+   "cat": "Special Occasions & Event Coordination",
+   "n": "Local juices",
+   "p": 20,
+   "f": "",
+   "u": "/litre"
+  },
+  {
+   "id": "b14er7gw",
+   "cat": "Special Occasions & Event Coordination",
+   "n": "Vendor coordination",
+   "p": 500,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "b18ullv0",
+   "cat": "Special Occasions & Event Coordination",
+   "n": "Day-of coordination",
+   "p": 500,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "byuwb4c",
+   "cat": "Special Occasions & Event Coordination",
+   "n": "Week-of coordination",
+   "p": 1350,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "x1796040000001",
+   "cat": "Special Occasions & Event Coordination",
+   "n": "Month-of coordination, Essential",
+   "p": 1000,
+   "f": "",
+   "u": "",
+   "i": "A planning timeline and checklist\nWeekly check-ins with you\nCoordination of up to 3 vendors\nConfirmations in the final week\nEvent-day coordination is not included\nVenue, vendor, catering, décor and cleanup costs are paid by the client and are not included."
+  },
+  {
+   "id": "x1796040000002",
+   "cat": "Special Occasions & Event Coordination",
+   "n": "Month-of coordination, Plus",
+   "p": 2000,
+   "f": "",
+   "u": "",
+   "i": "Everything in Essential\nUp to 6 vendors coordinated\nDécor planning and sourcing\nGuest and RSVP tracking\nRun-of-show schedule\nDay-of coordination: one coordinator, up to 8 hours\n2 ushers for those hours\nVenue, vendor, catering, décor and cleanup costs are paid by the client and are not included."
+  },
+  {
+   "id": "be60yxs",
+   "cat": "Special Occasions & Event Coordination",
+   "n": "Month-of coordination, Signature",
+   "p": 3000,
+   "f": "",
+   "u": "",
+   "i": "Everything in Plus\nNo vendor limit\nMC arrangements\nUp to 3 ushers for the full event\nPost-event wrap-up: confirming vendors have collected their items, checking final vendor accounts and a short summary of the event\nVenue, vendor, catering, décor and cleanup costs are paid by the client and are not included."
+  },
+  {
+   "id": "bsibk3f",
+   "cat": "Special Occasions & Event Coordination",
+   "n": "MC services",
+   "p": 600,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "beri92m",
+   "cat": "Special Occasions & Event Coordination",
+   "n": "Event cleanup, small, pre-event",
+   "p": 300,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "b1503k8h",
+   "cat": "Special Occasions & Event Coordination",
+   "n": "Event cleanup, small, post-event",
+   "p": 450,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "b1b2u3v0",
+   "cat": "Special Occasions & Event Coordination",
+   "n": "Event cleanup, medium, pre-event",
+   "p": 500,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "bdh4ixf",
+   "cat": "Special Occasions & Event Coordination",
+   "n": "Event cleanup, medium, post-event",
+   "p": 780,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "bn3te8c",
+   "cat": "Special Occasions & Event Coordination",
+   "n": "Event cleanup, large, pre-event",
+   "p": 700,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "bqmc2ab",
+   "cat": "Special Occasions & Event Coordination",
+   "n": "Event cleanup, large, post-event",
+   "p": 1000,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "b1eyntsk",
+   "cat": "Special Occasions & Event Coordination",
+   "n": "Event cleanup, very large, pre-event",
+   "p": 1100,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "b1c0l26j",
+   "cat": "Special Occasions & Event Coordination",
+   "n": "Event cleanup, very large, post-event",
+   "p": 1300,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "bg7jmgw",
+   "cat": "Special Occasions & Event Coordination",
+   "n": "Event personnel",
+   "p": 200,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "b3815fb",
+   "cat": "Pickup & Delivery",
+   "n": "Prescription / medication pickup",
+   "p": 50,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "b1wo7ump",
+   "cat": "Pickup & Delivery",
+   "n": "Meal pickup and delivery",
+   "p": 50,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "b3chekk",
+   "cat": "Pickup & Delivery",
+   "n": "Standard document pickup/delivery",
+   "p": 65,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "b1wsr08i",
+   "cat": "Pickup & Delivery",
+   "n": "Small package",
+   "p": 65,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "b11j0u6o",
+   "cat": "Pickup & Delivery",
+   "n": "Medium package",
+   "p": 75,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "b11j1jrk",
+   "cat": "Pickup & Delivery",
+   "n": "Large package",
+   "p": 85,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "b1xlwdd8",
+   "cat": "Pickup & Delivery",
+   "n": "Trucking",
+   "p": 100,
+   "f": "s",
+   "u": ""
+  },
+  {
+   "id": "bh9z916",
+   "cat": "Senior Assistance & Companionship",
+   "n": "Wellness visits",
+   "p": 60,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "b1o176gw",
+   "cat": "Senior Assistance & Companionship",
+   "n": "Companionship check-in, base",
+   "p": 80,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "b490dqt",
+   "cat": "Senior Assistance & Companionship",
+   "n": "Companionship, additional time",
+   "p": 30,
+   "f": "",
+   "u": "/hr"
+  },
+  {
+   "id": "bk9qdj0",
+   "cat": "Senior Assistance & Companionship",
+   "n": "Home assistance, 1–3 hrs",
+   "p": 80,
+   "f": "",
+   "u": "/hr"
+  },
+  {
+   "id": "x1795101006881",
+   "cat": "Senior Assistance & Companionship",
+   "n": "In-Home Senior Care Service",
+   "p": 0,
+   "f": "m",
+   "u": ""
+  },
+  {
+   "id": "bxgsvoi",
+   "cat": "Senior Assistance & Companionship",
+   "n": "Half-day, up to 4hrs",
+   "p": 160,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "btsobn8",
+   "cat": "Senior Assistance & Companionship",
+   "n": "Full day, up to 8hrs",
+   "p": 220,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "bmeqm2x",
+   "cat": "Senior Assistance & Companionship",
+   "n": "Appointment accompaniment",
+   "p": 80,
+   "f": "",
+   "u": "/hr"
+  },
+  {
+   "id": "b1i9aa40",
+   "cat": "Senior Assistance & Companionship",
+   "n": "Bill payment",
+   "p": 80,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "b10b3toa",
+   "cat": "Senior Assistance & Companionship",
+   "n": "Recurring, 2+ weeks",
+   "p": 200,
+   "f": "",
+   "u": "/day"
+  },
+  {
+   "id": "b3avfrm",
+   "cat": "Senior Assistance & Companionship",
+   "n": "Family update report (per week)",
+   "p": 50,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "b1q65bg",
+   "cat": "Senior Assistance & Companionship",
+   "n": "Laundry pickup",
+   "p": 30,
+   "f": "",
+   "u": "/movement"
+  },
+  {
+   "id": "b64sj3n",
+   "cat": "Senior Assistance & Companionship",
+   "n": "Laundry drop-off",
+   "p": 30,
+   "f": "",
+   "u": "/movement"
+  },
+  {
+   "id": "br1qia",
+   "cat": "Senior Assistance & Companionship",
+   "n": "Laundry return",
+   "p": 30,
+   "f": "",
+   "u": "/movement"
+  },
+  {
+   "id": "b1y2ibyb",
+   "cat": "Destination Hair Care & Grooming",
+   "n": "Hair wash",
+   "p": 100,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "b5bubux",
+   "cat": "Destination Hair Care & Grooming",
+   "n": "Scalp exfoliation only",
+   "p": 80,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "bmrkjxa",
+   "cat": "Destination Hair Care & Grooming",
+   "n": "Scalp care package",
+   "p": 250,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "b1fedrew",
+   "cat": "Destination Hair Care & Grooming",
+   "n": "Braiding with extensions",
+   "p": 150,
+   "f": "r",
+   "u": ""
+  },
+  {
+   "id": "b6tj4wv",
+   "cat": "Destination Hair Care & Grooming",
+   "n": "Protective styling",
+   "p": 100,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "buopxfs",
+   "cat": "Destination Hair Care & Grooming",
+   "n": "Children’s natural braiding",
+   "p": 50,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "bjpsswz",
+   "cat": "Destination Hair Care & Grooming",
+   "n": "Haircut, children and adults",
+   "p": 80,
+   "f": "r",
+   "u": ""
+  },
+  {
+   "id": "byjfmtz",
+   "cat": "Destination Hair Care & Grooming",
+   "n": "Basic detangling",
+   "p": 50,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "b46of3o",
+   "cat": "Destination Hair Care & Grooming",
+   "n": "Wash with deep conditioning",
+   "p": 150,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "by8nk0b",
+   "cat": "Visitor & Relocation Assistance",
+   "n": "Accommodation search and booking service",
+   "p": 150,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "b1kak5z8",
+   "cat": "Visitor & Relocation Assistance",
+   "n": "Local orientation",
+   "p": 200,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "b1mov3qs",
+   "cat": "Visitor & Relocation Assistance",
+   "n": "Relocation package includes accommodation search, booking, grocery and essentials shopping & stocking, and airport pickup",
+   "p": 400,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "bi4yv5o",
+   "cat": "Visitor & Relocation Assistance",
+   "n": "In-island moving",
+   "p": 200,
+   "f": "s",
+   "u": "depends on weight"
+  },
+  {
+   "id": "b121d19p",
+   "cat": "Visitor & Relocation Assistance",
+   "n": "In-island moving, with packing assistance",
+   "p": 350,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "b1fmuuge",
+   "cat": "Meal Prep Services",
+   "n": "Basic package, 5–7 meals",
+   "p": 395,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "b1u4uzhw",
+   "cat": "Meal Prep Services",
+   "n": "Standard package, 8–10 meals",
+   "p": 430,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "b18yy19k",
+   "cat": "Meal Prep Services",
+   "n": "Premium package, 11–14 meals",
+   "p": 500,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "b1ax1rx5",
+   "cat": "Meal Prep Services",
+   "n": "Custom package, 15+ meals",
+   "p": 0,
+   "f": "m",
+   "u": ""
+  },
+  {
+   "id": "bh6k6mu",
+   "cat": "Meal Prep Services",
+   "n": "Prepared menu meal",
+   "p": 30,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "b44yj5z",
+   "cat": "Meal Prep Services",
+   "n": "Healthy snacks",
+   "p": 0,
+   "f": "m",
+   "u": ""
+  },
+  {
+   "id": "b1ezhhpz",
+   "cat": "Meal Prep Services",
+   "n": "Natural juices",
+   "p": 0,
+   "f": "m",
+   "u": ""
+  },
+  {
+   "id": "b2r2bvc",
+   "cat": "Meal Prep Services",
+   "n": "Desserts of the day",
+   "p": 0,
+   "f": "m",
+   "u": ""
+  },
+  {
+   "id": "b1npsrhb",
+   "cat": "Errand Services",
+   "n": "Ministry Errand",
+   "p": 50,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "bwow9au",
+   "cat": "Errand Services",
+   "n": "Shipping errand only",
+   "p": 120,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "bbuorhn",
+   "cat": "Errand Services",
+   "n": "Pickup and shipment service",
+   "p": 165,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "x1795624755542",
+   "cat": "Errand Services",
+   "n": "Ministry Document Application & Collection",
+   "p": 100,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "bc211h7",
+   "cat": "Custom Requests & Personalized Errands",
+   "n": "Custom request",
+   "p": 0,
+   "f": "m",
+   "u": ""
+  },
+  {
+   "id": "b1ogu280",
+   "cat": "Custom Requests & Personalized Errands",
+   "n": "Personalized errand service",
+   "p": 0,
+   "f": "m",
+   "u": ""
+  },
+  {
+   "id": "bnosgfy",
+   "cat": "Package Deals",
+   "n": "Home Essentials",
+   "p": 100,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "bkow0wv",
+   "cat": "Package Deals",
+   "n": "Grocery & Put-Away",
+   "p": 160,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "bm5babu",
+   "cat": "Package Deals",
+   "n": "Busy Household",
+   "p": 110,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "b1fmltm1",
+   "cat": "Package Deals",
+   "n": "Errand Convenience",
+   "p": 115,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "b1jsndyd",
+   "cat": "Package Deals",
+   "n": "Senior Peace of Mind",
+   "p": 110,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "b1bf896y",
+   "cat": "Package Deals",
+   "n": "Visitor Welcome",
+   "p": 350,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "b1sk176y",
+   "cat": "Package Deals",
+   "n": "Move-In Essentials",
+   "p": 360,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "br31nfd",
+   "cat": "Package Deals",
+   "n": "Meal Prep Starter",
+   "p": 395,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "b1n5z8c4",
+   "cat": "Package Deals",
+   "n": "Meal Prep Plus",
+   "p": 430,
+   "f": "",
+   "u": ""
+  }
+ ],
+ "add": [
+  {
+   "i": 8,
+   "n": "Same-day service",
+   "p": 20,
+   "u": "/booking"
+  },
+  {
+   "i": 9,
+   "n": "After-hours service",
+   "p": 30,
+   "u": "/booking"
+  }
+ ],
+ "cfg": {
+  "z": {
+   "1": 0,
+   "2": 10,
+   "3": 15,
+   "4": 25,
+   "5": 40
+  },
+  "z5pd": 150,
+  "step": 5,
+  "fixedM": [
+   "PayPal",
+   "Subscription PayPal"
+  ],
+  "pctM": [
+   "PayPal",
+   "Subscription PayPal",
+   "Bank Transfer"
+  ],
+  "fixed": 13,
+  "pct": 2.2,
+  "cod": 150,
+  "areas": {
+   "New Westerhall": 4
+  }
+ },
+ "rates": {
+  "US": 2.67,
+  "USB": 2.67,
+  "USC": 2.67,
+  "CA": 1.2,
+  "GB": 3
+ },
+ "hidePay": [
+  "Bank Transfer"
+ ],
+ "hrs": {
+  "0": [
+   "14:00",
+   "18:00"
+  ],
+  "1": [
+   "09:00",
+   "17:00"
+  ],
+  "2": [
+   "09:00",
+   "17:00"
+  ],
+  "3": [
+   "09:00",
+   "17:00"
+  ],
+  "4": [
+   "09:00",
+   "17:00"
+  ],
+  "5": [
+   "09:00",
+   "18:00"
+  ],
+  "6": [
+   "10:00",
+   "18:00"
+  ]
+ },
+ "off": [],
+ "faq": [
+  {
+   "q": "What is Sereni-Concierge?",
+   "a": "A personal errand and lifestyle concierge service in St. George's, Grenada. We take on everyday tasks, errands, shopping, deliveries, household help, appointments, care coordination and personalized customer requests, so you can focus on what matters and regain control of your time."
+  },
+  {
+   "q": "Where do you serve?",
+   "a": "We serve St. George's and the surrounding areas. Each area has a small service fee, which your estimate shows. We do not service St. Andrew (including Grenville) or St. Mark. Type your area in the request form and we will confirm."
+  },
+  {
+   "q": "How do I request a service?",
+   "a": "Choose services in the app or describe what you need, then send it to us on WhatsApp or by email. You can also call us."
+  },
+  {
+   "q": "How fast will you reply?",
+   "a": "We reply during booking hours: Sunday 2–6 pm, Monday–Thursday 9 am–5 pm, Friday 9 am–6 pm, Saturday 10 am–6 pm. For an urgent request, please call us or use WhatsApp instead of email."
+  },
+  {
+   "q": "Can I choose the time?",
+   "a": "Choose your day and a time window (morning, afternoon, late afternoon or flexible). We confirm the exact time when we reply. Groceries and errands are done on your chosen day within your window. For appointments, pickups or transport, choose Exact time. Days that are fully booked are greyed out in the calendar."
+  },
+  {
+   "q": "How are prices worked out?",
+   "a": "The prices listed are starting prices for the service itself. Groceries, bills and other costs are extra and agreed with you first. The estimate is a guide, and we confirm your final price before we start."
+  },
+  {
+   "q": "How can I pay?",
+   "a": "{pay}"
+  },
+  {
+   "q": "Do I pay before the service?",
+   "a": "Yes. Payment is made upfront, before the service begins. Pay on delivery is not offered unless we have approved it for your service in advance."
+  },
+  {
+   "q": "Can I cancel or change my booking?",
+   "a": "Yes. Cancel 24 hours or more before the start and 100% of what you paid is refunded. Cancel less than 24 hours before and 50% is refunded. Once the service has started there is no refund. Refunds are made within 5 to 10 business days, depending on your payment method. Changes to a booking must be approved by us in advance."
+  },
+  {
+   "q": "How long is my confirmed price valid?",
+   "a": "Three calendar months from the date we confirm it."
+  },
+  {
+   "q": "Can I book a service as a gift for someone?",
+   "a": "Yes. Use the Give the gift of time box on the Home screen, or call us or message us on WhatsApp with who it is for, what you would like and when. We will arrange it with them."
+  }
+ ],
+ "at": "2026-11-30T16:37:36.610Z"
+}
