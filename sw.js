@@ -1,0 +1,4 @@
+const V="sereni-v4",F=["./","index.html","manifest.webmanifest","icon-192.png","icon-512.png","privacy.html","img/hero.jpg","img/cat-1.jpg","img/cat-2.jpg","img/cat-3.jpg","img/cat-4.jpg","img/cat-5.jpg","img/cat-6.jpg","img/cat-7.jpg","img/cat-8.jpg","img/cat-9.jpg","img/cat-10.jpg","img/cat-11.jpg","img/cat-12.jpg","img/cat-13.jpg","img/cat-14.jpg","img/cat-15.jpg"];
+self.addEventListener("install",e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(F)));self.skipWaiting()});
+self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==V).map(x=>caches.delete(x)))));self.clients.claim()});
+self.addEventListener("fetch",e=>{if(e.request.method!=="GET")return;e.respondWith(fetch(e.request).then(r=>{const c=r.clone();caches.open(V).then(x=>x.put(e.request,c));return r}).catch(()=>caches.match(e.request).then(m=>m||caches.match("index.html"))))});
