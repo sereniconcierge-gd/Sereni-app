@@ -129,7 +129,8 @@ a.l{color:var(--gr);font-weight:700}
 <button class="btn alt" id="inst" hidden>Install the app on your phone</button>
 <p class="muted" id="ios" hidden>On iPhone: tap Share, then Add to Home Screen.</p>
 <p class="muted"><a class="l" href="privacy.html">Privacy policy</a></p>
-<p class="muted" style="font-size:.78rem">App version 30 Nov 2026 (v14)</p>
+<p class="muted" id="insth" style="font-size:.85rem">Trouble installing? Open this page in Chrome, tap the ⋮ menu, then choose Add to Home screen.</p>
+<p class="muted" id="ver" style="font-size:.78rem" hidden>App version 30 Nov 2026 (v15)</p>
 </section>
 </main>
 <datalist id="arl"></datalist>
@@ -216,6 +217,8 @@ $("#cp").onclick=function(){if(!reqOk())return;var m=msg();(navigator.clipboard?
 var dp=null;window.addEventListener("beforeinstallprompt",function(e){e.preventDefault();dp=e;$("#inst").hidden=false});
 $("#inst").onclick=function(){if(dp){dp.prompt();dp=null;$("#inst").hidden=true}};
 if(/iphone|ipad/i.test(navigator.userAgent)&&!window.matchMedia("(display-mode: standalone)").matches)$("#ios").hidden=false;
+if(/iphone|ipad/i.test(navigator.userAgent)||window.matchMedia("(display-mode: standalone)").matches)$("#insth").hidden=true;
+if(/[?&]ver(\b|=)/.test(location.search))$("#ver").hidden=false;
 function okData(d){try{if(!d||!Array.isArray(d.svc)||!d.svc.length||!Array.isArray(d.add)||!d.cfg||!d.cfg.z||!d.rates)return false;if(!d.svc.every(function(s){return s&&s.id&&s.cat&&s.n&&typeof s.p==="number"&&s.p>=0}))return false;if(!d.add.every(function(a){return a&&a.n&&typeof a.p==="number"&&a.p>=0&&typeof a.i==="number"}))return false;if(!(d.rates.US>0&&d.rates.CA>0&&d.rates.GB>0))return false;for(var k=1;k<6;k++)if(typeof d.cfg.z[k]!=="number")return false;return true}catch(e){return false}}
 function rUpd(){var u=$("#upd");if(!u)return;var d=DATA.at?new Date(DATA.at):null;u.textContent=d&&!isNaN(d)?"Prices last updated "+d.toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"})+".":""}
 function applyData(d){DATA=d;C=DATA.cfg;mkCats();Object.keys(sel).forEach(function(id){if(!DATA.svc.some(function(s){return s.id===id}))delete sel[id]});Object.keys(ads).forEach(function(i){if(!DATA.add.some(function(a){return String(a.i)===i}))delete ads[i]});fillAreas();rSvc();rPick();rTot();rTiles();rUpd()}
