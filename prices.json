@@ -454,7 +454,7 @@
    "p": 35,
    "f": "",
    "u": "/movement",
-   "i": "A single laundry trip. Laundromat charges are paid by you."
+   "i": "A single laundry trip. Laundromat charges are paid by the client."
   },
   {
    "id": "b7kpmhh",
@@ -463,7 +463,7 @@
    "p": 35,
    "f": "",
    "u": "/movement",
-   "i": "A single laundry trip. Laundromat charges are paid by you."
+   "i": "A single laundry trip. Laundromat charges are paid by you the client."
   },
   {
    "id": "biwrp78",
@@ -472,7 +472,7 @@
    "p": 35,
    "f": "",
    "u": "/movement",
-   "i": "A single laundry trip. Laundromat charges are paid by you."
+   "i": "A single laundry trip. Laundromat charges are paid by you the client."
   },
   {
    "id": "bav9d54",
@@ -704,7 +704,7 @@
   {
    "id": "bg7jmgw",
    "cat": "Special Occasions & Event Coordination",
-   "n": "Event personnel",
+   "n": "Event personnel (man / woman)",
    "p": 200,
    "f": "",
    "u": ""
@@ -772,7 +772,7 @@
    "p": 60,
    "f": "",
    "u": "/hr",
-   "i": "A friendly visit of up to 2 hours to see how you are doing: conversation, a look around to make sure the home is safe and comfortable, reminders about medication and appointments, and a hand with small things you need. It is not medical care."
+   "i": "A friendly visit of up to 2 hours to see how you are doing: conversation, a look around to make sure the home is safe and comfortable, reminders about medication and appointments, and a hand with small tasks around the house. It is not medical care."
   },
   {
    "id": "b490dqt",
@@ -822,7 +822,7 @@
   {
    "id": "x1796200000003",
    "cat": "Senior Assistance & Companionship",
-   "n": "In-home senior care, coordinated",
+   "n": "In-Home senior care, coordinated",
    "p": 0,
    "f": "m",
    "u": "",
@@ -835,7 +835,7 @@
    "p": 50,
    "f": "",
    "u": "/hr",
-   "i": "We go with you to your appointment and stay for support. The price is the same with or without transportation."
+   "i": "We go with you or your loved one to your appointment and stay for support. The price is the same with or without transportation."
   },
   {
    "id": "b1i9aa40",
@@ -848,7 +848,7 @@
   {
    "id": "b3avfrm",
    "cat": "Senior Assistance & Companionship",
-   "n": "Family update report (per week)",
+   "n": "Senior Care Family & Doctor update report (per week)",
    "p": 50,
    "f": "",
    "u": ""
@@ -856,7 +856,7 @@
   {
    "id": "x1796200000004",
    "cat": "Senior Assistance & Companionship",
-   "n": "Full laundry coordination service",
+   "n": "Full laundry coordination assistance ",
    "p": 100,
    "f": "",
    "u": "",
@@ -892,7 +892,7 @@
   {
    "id": "b1y2ibyb",
    "cat": "Destination Hair Care & Grooming",
-   "n": "Hair wash",
+   "n": "Hair wash ",
    "p": 100,
    "f": "",
    "u": ""
@@ -921,7 +921,7 @@
    "p": 320,
    "f": "",
    "u": "",
-   "i": "Hair wash and conditioning, a blowout or steam press, and styling."
+   "i": "Hair wash, deep conditioning, a blowout / steam press, and styling."
   },
   {
    "id": "x1796300000012",
@@ -930,25 +930,7 @@
    "p": 100,
    "f": "",
    "u": "",
-   "i": "A locks retwist only. Washing is not included."
-  },
-  {
-   "id": "x1796300000013",
-   "cat": "Destination Hair Care & Grooming",
-   "n": "Locks wash and retwist",
-   "p": 200,
-   "f": "",
-   "u": "",
-   "i": "A locks wash and a retwist."
-  },
-  {
-   "id": "x1796300000014",
-   "cat": "Destination Hair Care & Grooming",
-   "n": "Locks care package",
-   "p": 250,
-   "f": "",
-   "u": "",
-   "i": "A locks wash, deep conditioning and a retwist."
+   "i": "A locks retwist only. \nWashing is not included."
   },
   {
    "id": "b1fedrew",
@@ -977,9 +959,25 @@
   {
    "id": "bjpsswz",
    "cat": "Destination Hair Care & Grooming",
-   "n": "Haircut, children and adults",
+   "n": "Men's Haircut ",
    "p": 80,
    "f": "r",
+   "u": ""
+  },
+  {
+   "id": "x1796156397530",
+   "cat": "Destination Hair Care & Grooming",
+   "n": "Women's Haircut & Styling",
+   "p": 110,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "x1796156364376",
+   "cat": "Destination Hair Care & Grooming",
+   "n": "Hair & Beard trim",
+   "p": 90,
+   "f": "",
    "u": ""
   },
   {
@@ -993,10 +991,19 @@
   {
    "id": "b46of3o",
    "cat": "Destination Hair Care & Grooming",
-   "n": "Wash with deep conditioning",
+   "n": "Hair Wash with deep conditioning",
    "p": 150,
    "f": "",
    "u": ""
+  },
+  {
+   "id": "x1796300000014",
+   "cat": "Destination Hair Care & Grooming",
+   "n": "Locks care package",
+   "p": 250,
+   "f": "",
+   "u": "",
+   "i": "A wash & deep conditioning, a retwist and Styling."
   },
   {
    "id": "by8nk0b",
@@ -1009,7 +1016,7 @@
   {
    "id": "b1kak5z8",
    "cat": "Visitor & Relocation Assistance",
-   "n": "Local orientation",
+   "n": "Local orientation tour",
    "p": 200,
    "f": "",
    "u": ""
@@ -1017,10 +1024,11 @@
   {
    "id": "b1mov3qs",
    "cat": "Visitor & Relocation Assistance",
-   "n": "Relocation package includes accommodation search, booking, grocery and essentials shopping & stocking, and airport pickup",
+   "n": "Relocation package",
    "p": 400,
    "f": "",
-   "u": ""
+   "u": "",
+   "i": "includes accommodation search, booking, grocery and essentials shopping & stocking, and airport pickup"
   },
   {
    "id": "bi4yv5o",
@@ -1035,6 +1043,14 @@
    "cat": "Visitor & Relocation Assistance",
    "n": "In-island moving, with packing assistance",
    "p": 350,
+   "f": "",
+   "u": ""
+  },
+  {
+   "id": "x1796161928377",
+   "cat": "Visitor & Relocation Assistance",
+   "n": "In-island moving, with repacking assistance",
+   "p": 400,
    "f": "",
    "u": ""
   },
@@ -1251,7 +1267,8 @@
   "pct": 2.2,
   "cod": 150,
   "areas": {
-   "New Westerhall": 4
+   "New Westerhall": 4,
+   "Beaulieu": 1
   }
  },
  "rates": {
@@ -1306,7 +1323,7 @@
   },
   {
    "q": "What if you do not offer the service I need?",
-   "a": "Tell us what you need. If we do not provide it ourselves, we can coordinate it for you if you wish. Coordination costs 10% of the vendor's price, and your invoice shows the full amount before you pay."
+   "a": "Tell us what you need. If we do not provide it ourselves, we can coordinate it for you if you wish. Coordination is 10% of the vendor's price as standard, with a minimum fee of EC$30. Harder jobs, such as several vendors, a rush or after-hours request, or lots of communication, are 20%. Your invoice shows the full amount before you pay."
   },
   {
    "q": "How do I request a service?",
@@ -1345,5 +1362,5 @@
    "a": "Yes. Use the Give the gift of time box on the Home screen, or call us or message us on WhatsApp with who it is for, what you would like and when. We will arrange it with them."
   }
  ],
- "at": "2026-12-01T19:55:26.283Z"
+ "at": "2026-12-01T22:22:11.576Z"
 }
