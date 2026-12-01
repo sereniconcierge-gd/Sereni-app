@@ -36,7 +36,7 @@
   {
    "id": "b1yur8fz",
    "cat": "Grocery & Personal Shopping",
-   "n": "Online shopping",
+   "n": "Online shopping only",
    "p": 120,
    "f": "",
    "u": ""
@@ -44,8 +44,8 @@
   {
    "id": "bwqf1jm",
    "cat": "Grocery & Personal Shopping",
-   "n": "Online, clearance + pickup & delivery",
-   "p": 150,
+   "n": "Online shopping, clearance + pickup & delivery",
+   "p": 200,
    "f": "",
    "u": ""
   },
@@ -85,15 +85,7 @@
    "id": "b16uure3",
    "cat": "Transportation",
    "n": "Airport transfer, 1–3 passengers",
-   "p": 70,
-   "f": "",
-   "u": ""
-  },
-  {
-   "id": "b149k5d7",
-   "cat": "Transportation",
-   "n": "Airport transfer, 4–6 passengers",
-   "p": 90,
+   "p": 100,
    "f": "",
    "u": ""
   },
@@ -202,84 +194,130 @@
    "u": ""
   },
   {
-   "id": "b37tbo2",
+   "id": "bc52dl1",
    "cat": "Small Business Assistance & Support",
-   "n": "Construction helper recruitment (daily rate)",
-   "p": 80,
-   "f": "",
-   "u": "/day"
+   "n": "Construction helper, temporary worker, daily rate (business)",
+   "p": 100,
+   "f": "B",
+   "u": "/day",
+   "i": "Temporary or part-time worker, priced per worker per day. Enter the number of worker-days (workers × days), paid upfront. Please give at least 5 days notice before the worker is needed. You pay the worker directly, including NIS and other contributions."
   },
   {
-   "id": "bbk778b",
+   "id": "blmv963",
    "cat": "Small Business Assistance & Support",
-   "n": "Construction helper placement fee",
+   "n": "Construction helper, temporary worker, daily rate (homeowner / individual)",
+   "p": 130,
+   "f": "H",
+   "u": "/day",
+   "i": "Temporary or part-time worker, priced per worker per day. Enter the number of worker-days (workers × days), paid upfront. Please give at least 5 days notice before the worker is needed. You pay the worker directly, including NIS and other contributions."
+  },
+  {
+   "id": "b47mv12",
+   "cat": "Small Business Assistance & Support",
+   "n": "Construction helper placement fee (permanent worker)",
    "p": 100,
    "f": "",
-   "u": ""
+   "u": "",
+   "i": "Permanent worker placement. The fee is due at least 5 days before the worker is dispatched. It is refunded if you no longer want the worker before they are dispatched. It is not refundable once the worker has been dispatched. You pay the worker directly, including NIS and other contributions."
   },
   {
-   "id": "b16vqg9j",
+   "id": "b17s0ts0",
    "cat": "Small Business Assistance & Support",
-   "n": "Mason recruitment (daily rate)",
-   "p": 150,
-   "f": "",
-   "u": "/day"
+   "n": "Mason, temporary worker, daily rate (business)",
+   "p": 170,
+   "f": "B",
+   "u": "/day",
+   "i": "Temporary or part-time worker, priced per worker per day. Enter the number of worker-days (workers × days), paid upfront. Please give at least 5 days notice before the worker is needed. You pay the worker directly, including NIS and other contributions."
   },
   {
-   "id": "b77dym6",
+   "id": "b1qu1qmr",
    "cat": "Small Business Assistance & Support",
-   "n": "Mason placement fee",
+   "n": "Mason placement fee (permanent worker)",
    "p": 100,
    "f": "",
-   "u": ""
+   "u": "",
+   "i": "Permanent worker placement. The fee is due at least 5 days before the worker is dispatched. It is refunded if you no longer want the worker before they are dispatched. It is not refundable once the worker has been dispatched. You pay the worker directly, including NIS and other contributions."
   },
   {
-   "id": "b99wp6p",
+   "id": "bcu7rx2",
    "cat": "Small Business Assistance & Support",
-   "n": "Carpenter recruitment (daily rate)",
-   "p": 150,
-   "f": "",
-   "u": "/day"
+   "n": "Carpenter, temporary worker, daily rate (business)",
+   "p": 170,
+   "f": "B",
+   "u": "/day",
+   "i": "Temporary or part-time worker, priced per worker per day. Enter the number of worker-days (workers × days), paid upfront. Please give at least 5 days notice before the worker is needed. You pay the worker directly, including NIS and other contributions."
   },
   {
-   "id": "b9xck14",
+   "id": "b1nbmb3s",
    "cat": "Small Business Assistance & Support",
-   "n": "Carpenter placement fee",
+   "n": "Carpenter, temporary worker, daily rate (homeowner / individual)",
+   "p": 200,
+   "f": "H",
+   "u": "/day",
+   "i": "Temporary or part-time worker, priced per worker per day. Enter the number of worker-days (workers × days), paid upfront. Please give at least 5 days notice before the worker is needed. You pay the worker directly, including NIS and other contributions."
+  },
+  {
+   "id": "b14maxxh",
+   "cat": "Small Business Assistance & Support",
+   "n": "Carpenter placement fee (permanent worker)",
    "p": 100,
    "f": "",
-   "u": ""
+   "u": "",
+   "i": "Permanent worker placement. The fee is due at least 5 days before the worker is dispatched. It is refunded if you no longer want the worker before they are dispatched. It is not refundable once the worker has been dispatched. You pay the worker directly, including NIS and other contributions."
   },
   {
-   "id": "bflmth8",
+   "id": "b10tua7f",
    "cat": "Small Business Assistance & Support",
-   "n": "Painter recruitment (daily rate)",
-   "p": 150,
-   "f": "",
-   "u": "/day"
+   "n": "Painter, temporary worker, daily rate (business)",
+   "p": 170,
+   "f": "B",
+   "u": "/day",
+   "i": "Temporary or part-time worker, priced per worker per day. Enter the number of worker-days (workers × days), paid upfront. Please give at least 5 days notice before the worker is needed. You pay the worker directly, including NIS and other contributions."
   },
   {
-   "id": "btz9fhx",
+   "id": "b1ri35ol",
    "cat": "Small Business Assistance & Support",
-   "n": "Painter placement fee",
+   "n": "Painter, temporary worker, daily rate (homeowner / individual)",
+   "p": 200,
+   "f": "H",
+   "u": "/day",
+   "i": "Temporary or part-time worker, priced per worker per day. Enter the number of worker-days (workers × days), paid upfront. Please give at least 5 days notice before the worker is needed. You pay the worker directly, including NIS and other contributions."
+  },
+  {
+   "id": "b1ftfhq0",
+   "cat": "Small Business Assistance & Support",
+   "n": "Painter placement fee (permanent worker)",
    "p": 100,
    "f": "",
-   "u": ""
+   "u": "",
+   "i": "Permanent worker placement. The fee is due at least 5 days before the worker is dispatched. It is refunded if you no longer want the worker before they are dispatched. It is not refundable once the worker has been dispatched. You pay the worker directly, including NIS and other contributions."
   },
   {
-   "id": "bo3zscv",
+   "id": "b1bmdqoo",
    "cat": "Small Business Assistance & Support",
-   "n": "Tiler recruitment (daily rate)",
-   "p": 150,
-   "f": "",
-   "u": "/day"
+   "n": "Tiler, temporary worker, daily rate (business)",
+   "p": 170,
+   "f": "B",
+   "u": "/day",
+   "i": "Temporary or part-time worker, priced per worker per day. Enter the number of worker-days (workers × days), paid upfront. Please give at least 5 days notice before the worker is needed. You pay the worker directly, including NIS and other contributions."
   },
   {
-   "id": "bx404bq",
+   "id": "b7cyfee",
    "cat": "Small Business Assistance & Support",
-   "n": "Tiler placement fee",
+   "n": "Tiler, temporary worker, daily rate (homeowner / individual)",
+   "p": 200,
+   "f": "H",
+   "u": "/day",
+   "i": "Temporary or part-time worker, priced per worker per day. Enter the number of worker-days (workers × days), paid upfront. Please give at least 5 days notice before the worker is needed. You pay the worker directly, including NIS and other contributions."
+  },
+  {
+   "id": "b1h0g80b",
+   "cat": "Small Business Assistance & Support",
+   "n": "Tiler placement fee (permanent worker)",
    "p": 100,
    "f": "",
-   "u": ""
+   "u": "",
+   "i": "Permanent worker placement. The fee is due at least 5 days before the worker is dispatched. It is refunded if you no longer want the worker before they are dispatched. It is not refundable once the worker has been dispatched. You pay the worker directly, including NIS and other contributions."
   },
   {
    "id": "b16pcyvg",
@@ -1204,5 +1242,5 @@
    "a": "Yes. Use the Give the gift of time box on the Home screen, or call us or message us on WhatsApp with who it is for, what you would like and when. We will arrange it with them."
   }
  ],
- "at": "2026-11-30T16:37:36.610Z"
+ "at": "2026-12-01T02:01:09.653Z"
 }
