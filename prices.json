@@ -92,7 +92,7 @@
   {
    "id": "b1eg01s9",
    "cat": "Kids Activities / Appointment Support",
-   "n": "Appointment accompaniment & support",
+   "n": "Appointment / Activity accompaniment & support",
    "p": 30,
    "f": "",
    "u": "/hr"
@@ -106,44 +106,20 @@
    "u": "/hr"
   },
   {
-   "id": "b1ptnl2h",
-   "cat": "Kids Activities / Appointment Support",
-   "n": "Child activity assistance",
-   "p": 0,
-   "f": "m",
-   "u": ""
-  },
-  {
    "id": "b1en8tc7",
    "cat": "Kids Activities / Appointment Support",
    "n": "Kid Pick Up & Drop-off Only (1–2 kids)",
-   "p": 70,
+   "p": 60,
    "f": "",
    "u": ""
-  },
-  {
-   "id": "b5npn08",
-   "cat": "Kids Activities / Appointment Support",
-   "n": "Kid Pick Up & Drop-off Only, recurring 1 week or more (1–2 kids, per day)",
-   "p": 50,
-   "f": "",
-   "u": "/day"
   },
   {
    "id": "bi57xx2",
    "cat": "Kids Activities / Appointment Support",
    "n": "After-school kid sitting near you (1–2 kids)",
-   "p": 90,
+   "p": 15,
    "f": "",
    "u": ""
-  },
-  {
-   "id": "bn9u78p",
-   "cat": "Kids Activities / Appointment Support",
-   "n": "After-school kid sitting near you, recurring 1 week or more (1–2 kids, per day)",
-   "p": 70,
-   "f": "",
-   "u": "/day"
   },
   {
    "id": "x1796300000001",
@@ -1362,5 +1338,5 @@
    "a": "Yes. Use the Give the gift of time box on the Home screen, or call us or message us on WhatsApp with who it is for, what you would like and when. We will arrange it with them."
   }
  ],
- "at": "2026-12-01T22:22:11.576Z"
+ "at": "2026-12-01T22:40:28.492Z"
 }
