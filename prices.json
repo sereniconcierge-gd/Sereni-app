@@ -146,6 +146,60 @@
    "u": "/day"
   },
   {
+   "id": "x1796300000001",
+   "cat": "Kids Activities / Appointment Support",
+   "n": "Child sitting, age 2 and over, daytime (7am to 6pm)",
+   "p": 15,
+   "f": "",
+   "u": "/child-hour",
+   "i": "Child sitting for children age 2 and over, in the daytime (7am to 6pm). In-home sitting at your own home. Daytime is 7am to 6pm and evening is 6pm to midnight. Maximum 3 children and maximum 6 hours per booking. Enter the number of child-hours (children × hours). We will ask for an emergency contact and any allergies in your request."
+  },
+  {
+   "id": "x1796300000002",
+   "cat": "Kids Activities / Appointment Support",
+   "n": "Child sitting, age 2 and over, evening (6pm to midnight)",
+   "p": 30,
+   "f": "",
+   "u": "/child-hour",
+   "i": "Child sitting for children age 2 and over, in the evening (6pm to midnight). In-home sitting at your own home. Daytime is 7am to 6pm and evening is 6pm to midnight. Maximum 3 children and maximum 6 hours per booking. Enter the number of child-hours (children × hours). We will ask for an emergency contact and any allergies in your request."
+  },
+  {
+   "id": "x1796300000003",
+   "cat": "Kids Activities / Appointment Support",
+   "n": "Child sitting, under 2, daytime (7am to 6pm)",
+   "p": 30,
+   "f": "",
+   "u": "/child-hour",
+   "i": "Child sitting for children under 2, in the daytime (7am to 6pm). Please leave feeding and sleeping instructions. In-home sitting at your own home. Daytime is 7am to 6pm and evening is 6pm to midnight. Maximum 3 children and maximum 6 hours per booking. Enter the number of child-hours (children × hours). We will ask for an emergency contact and any allergies in your request."
+  },
+  {
+   "id": "x1796300000004",
+   "cat": "Kids Activities / Appointment Support",
+   "n": "Child sitting, under 2, evening (6pm to midnight)",
+   "p": 50,
+   "f": "",
+   "u": "/child-hour",
+   "i": "Child sitting for children under 2, in the evening (6pm to midnight). Please leave feeding and sleeping instructions. In-home sitting at your own home. Daytime is 7am to 6pm and evening is 6pm to midnight. Maximum 3 children and maximum 6 hours per booking. Enter the number of child-hours (children × hours). We will ask for an emergency contact and any allergies in your request."
+  },
+  {
+   "id": "x1796300000005",
+   "cat": "Kids Activities / Appointment Support",
+   "n": "Child sitting, extra for after midnight",
+   "p": 100,
+   "f": "",
+   "u": "/booking",
+   "i": "Added to the booking when child sitting continues after midnight. EC$100 per booking."
+  },
+  {
+   "id": "x1796300000006",
+   "cat": "Kids Activities / Appointment Support",
+   "n": "Child sitting, extra for meal preparation",
+   "p": 100,
+   "f": "",
+   "u": "/booking",
+   "i": "Added to the booking when we need to prepare meals for the children. EC$100 per booking."
+  },
+  {
    "id": "b1on5f5h",
    "cat": "Small Business Assistance & Support",
    "n": "Administrative recruitment (daily rate)",
@@ -378,42 +432,47 @@
   {
    "id": "b12vr26e",
    "cat": "Home & Lifestyle Assistance",
-   "n": "Light housekeeping",
+   "n": "Home assistance",
    "p": 40,
    "f": "",
-   "u": "/hr"
+   "u": "/hr",
+   "i": "Help around the home, such as cleanup, doing the dishes and tidying up. Maximum 4 hours per booking."
   },
   {
    "id": "b1csr6nl",
    "cat": "Home & Lifestyle Assistance",
-   "n": "Laundry coordination",
-   "p": 90,
+   "n": "Full laundry coordination service",
+   "p": 100,
    "f": "",
-   "u": ""
+   "u": "",
+   "i": "We take care of your laundry from start to finish: we collect it, take it to the laundromat and bring it back. You pay the laundromat directly. Our fee covers the coordination."
   },
   {
    "id": "bmmhpsa",
    "cat": "Home & Lifestyle Assistance",
-   "n": "Laundry pickup",
-   "p": 30,
+   "n": "Laundry pickup only",
+   "p": 35,
    "f": "",
-   "u": "/movement"
+   "u": "/movement",
+   "i": "A single laundry trip. Laundromat charges are paid by you."
   },
   {
    "id": "b7kpmhh",
    "cat": "Home & Lifestyle Assistance",
-   "n": "Laundry drop-off",
-   "p": 30,
+   "n": "Laundry drop-off only",
+   "p": 35,
    "f": "",
-   "u": "/movement"
+   "u": "/movement",
+   "i": "A single laundry trip. Laundromat charges are paid by you."
   },
   {
    "id": "biwrp78",
    "cat": "Home & Lifestyle Assistance",
-   "n": "Laundry return",
-   "p": 30,
+   "n": "Laundry return only",
+   "p": 35,
    "f": "",
-   "u": "/movement"
+   "u": "/movement",
+   "i": "A single laundry trip. Laundromat charges are paid by you."
   },
   {
    "id": "bav9d54",
@@ -712,63 +771,71 @@
    "n": "Wellness visits",
    "p": 60,
    "f": "",
-   "u": ""
-  },
-  {
-   "id": "b1o176gw",
-   "cat": "Senior Assistance & Companionship",
-   "n": "Companionship check-in, base",
-   "p": 80,
-   "f": "",
-   "u": ""
+   "u": "/hr",
+   "i": "A friendly visit of up to 2 hours to see how you are doing: conversation, a look around to make sure the home is safe and comfortable, reminders about medication and appointments, and a hand with small things you need. It is not medical care."
   },
   {
    "id": "b490dqt",
    "cat": "Senior Assistance & Companionship",
-   "n": "Companionship, additional time",
-   "p": 30,
+   "n": "Indoor companionship",
+   "p": 40,
    "f": "",
-   "u": "/hr"
+   "u": "/hr",
+   "i": "Time with you at home. We keep you company, help in the kitchen, do light tidying, remind you about your medication, and enjoy small activities with you such as meditation, gentle yoga, games and conversation, so you stay connected and enjoy your day. Personal care such as bathing and feeding is not included."
+  },
+  {
+   "id": "x1796200000001",
+   "cat": "Senior Assistance & Companionship",
+   "n": "Outdoor companionship, minimum 4 hours",
+   "p": 260,
+   "f": "",
+   "u": "",
+   "i": "Companionship away from home: a walk, a drive, a day at the beach or a change of scenery, with company and light help along the way. The minimum is EC$260, which covers up to 4 hours. Each extra hour is EC$50."
+  },
+  {
+   "id": "x1796200000002",
+   "cat": "Senior Assistance & Companionship",
+   "n": "Outdoor companionship, extra hour",
+   "p": 50,
+   "f": "",
+   "u": "/hr",
+   "i": "Each extra hour of outdoor companionship after the first 4 hours."
   },
   {
    "id": "bk9qdj0",
    "cat": "Senior Assistance & Companionship",
-   "n": "Home assistance, 1–3 hrs",
-   "p": 80,
+   "n": "Home assistance",
+   "p": 40,
    "f": "",
-   "u": "/hr"
+   "u": "/hr",
+   "i": "Help around the home, such as cleanup, doing the dishes and tidying up. Maximum 4 hours per booking."
   },
   {
    "id": "x1795101006881",
    "cat": "Senior Assistance & Companionship",
    "n": "In-Home Senior Care Service",
+   "p": 25,
+   "f": "",
+   "u": "/hr",
+   "i": "Hourly care support at home for a senior, provided by our team. The care provider confirms the exact tasks after an assessment. This is not medical care. Medication administration and physical transfers are only offered if we confirm them."
+  },
+  {
+   "id": "x1796200000003",
+   "cat": "Senior Assistance & Companionship",
+   "n": "In-home senior care, coordinated",
    "p": 0,
    "f": "m",
-   "u": ""
-  },
-  {
-   "id": "bxgsvoi",
-   "cat": "Senior Assistance & Companionship",
-   "n": "Half-day, up to 4hrs",
-   "p": 160,
-   "f": "",
-   "u": ""
-  },
-  {
-   "id": "btsobn8",
-   "cat": "Senior Assistance & Companionship",
-   "n": "Full day, up to 8hrs",
-   "p": 220,
-   "f": "",
-   "u": ""
+   "u": "",
+   "i": "If our team is fully booked for the hours you need, we arrange a suitable care provider for you. The provider's fee is quoted to you, plus our coordination fee of EC$50 per day."
   },
   {
    "id": "bmeqm2x",
    "cat": "Senior Assistance & Companionship",
    "n": "Appointment accompaniment",
-   "p": 80,
+   "p": 50,
    "f": "",
-   "u": "/hr"
+   "u": "/hr",
+   "i": "We go with you to your appointment and stay for support. The price is the same with or without transportation."
   },
   {
    "id": "b1i9aa40",
@@ -779,14 +846,6 @@
    "u": ""
   },
   {
-   "id": "b10b3toa",
-   "cat": "Senior Assistance & Companionship",
-   "n": "Recurring, 2+ weeks",
-   "p": 200,
-   "f": "",
-   "u": "/day"
-  },
-  {
    "id": "b3avfrm",
    "cat": "Senior Assistance & Companionship",
    "n": "Family update report (per week)",
@@ -795,28 +854,40 @@
    "u": ""
   },
   {
+   "id": "x1796200000004",
+   "cat": "Senior Assistance & Companionship",
+   "n": "Full laundry coordination service",
+   "p": 100,
+   "f": "",
+   "u": "",
+   "i": "We take care of your laundry from start to finish: we collect it, take it to the laundromat and bring it back. You pay the laundromat directly. Our fee covers the coordination."
+  },
+  {
    "id": "b1q65bg",
    "cat": "Senior Assistance & Companionship",
-   "n": "Laundry pickup",
-   "p": 30,
+   "n": "Laundry pickup only",
+   "p": 35,
    "f": "",
-   "u": "/movement"
+   "u": "/movement",
+   "i": "A single laundry trip. Laundromat charges are paid by you."
   },
   {
    "id": "b64sj3n",
    "cat": "Senior Assistance & Companionship",
-   "n": "Laundry drop-off",
-   "p": 30,
+   "n": "Laundry drop-off only",
+   "p": 35,
    "f": "",
-   "u": "/movement"
+   "u": "/movement",
+   "i": "A single laundry trip. Laundromat charges are paid by you."
   },
   {
    "id": "br1qia",
    "cat": "Senior Assistance & Companionship",
-   "n": "Laundry return",
-   "p": 30,
+   "n": "Laundry return only",
+   "p": 35,
    "f": "",
-   "u": "/movement"
+   "u": "/movement",
+   "i": "A single laundry trip. Laundromat charges are paid by you."
   },
   {
    "id": "b1y2ibyb",
@@ -840,7 +911,44 @@
    "n": "Scalp care package",
    "p": 250,
    "f": "",
-   "u": ""
+   "u": "",
+   "i": "Hair wash and conditioning, scalp exfoliation and a scalp massage."
+  },
+  {
+   "id": "x1796300000011",
+   "cat": "Destination Hair Care & Grooming",
+   "n": "Full hair care",
+   "p": 320,
+   "f": "",
+   "u": "",
+   "i": "Hair wash and conditioning, a blowout or steam press, and styling."
+  },
+  {
+   "id": "x1796300000012",
+   "cat": "Destination Hair Care & Grooming",
+   "n": "Locks retwist only",
+   "p": 100,
+   "f": "",
+   "u": "",
+   "i": "A locks retwist only. Washing is not included."
+  },
+  {
+   "id": "x1796300000013",
+   "cat": "Destination Hair Care & Grooming",
+   "n": "Locks wash and retwist",
+   "p": 200,
+   "f": "",
+   "u": "",
+   "i": "A locks wash and a retwist."
+  },
+  {
+   "id": "x1796300000014",
+   "cat": "Destination Hair Care & Grooming",
+   "n": "Locks care package",
+   "p": 250,
+   "f": "",
+   "u": "",
+   "i": "A locks wash, deep conditioning and a retwist."
   },
   {
    "id": "b1fedrew",
@@ -1043,28 +1151,13 @@
    "u": ""
   },
   {
-   "id": "bnosgfy",
-   "cat": "Package Deals",
-   "n": "Home Essentials",
-   "p": 100,
-   "f": "",
-   "u": ""
-  },
-  {
-   "id": "bkow0wv",
-   "cat": "Package Deals",
-   "n": "Grocery & Put-Away",
-   "p": 160,
-   "f": "",
-   "u": ""
-  },
-  {
    "id": "bm5babu",
    "cat": "Package Deals",
    "n": "Busy Household",
-   "p": 110,
+   "p": 300,
    "f": "",
-   "u": ""
+   "u": "",
+   "i": "A grocery run, a meal pickup and delivery, and two hours of light housekeeping."
   },
   {
    "id": "b1fmltm1",
@@ -1072,15 +1165,17 @@
    "n": "Errand Convenience",
    "p": 115,
    "f": "",
-   "u": ""
+   "u": "",
+   "i": "A ministry run plus a document pickup or delivery."
   },
   {
    "id": "b1jsndyd",
    "cat": "Package Deals",
    "n": "Senior Peace of Mind",
-   "p": 110,
+   "p": 250,
    "f": "",
-   "u": ""
+   "u": "",
+   "i": "One hour of a wellness visit or companionship, a meal prepared in their home, and one hour of light home cleaning."
   },
   {
    "id": "b1bf896y",
@@ -1088,15 +1183,17 @@
    "n": "Visitor Welcome",
    "p": 350,
    "f": "",
-   "u": ""
+   "u": "",
+   "i": "Accommodation search and booking, plus a local tour."
   },
   {
    "id": "b1sk176y",
    "cat": "Package Deals",
    "n": "Move-In Essentials",
-   "p": 360,
+   "p": 600,
    "f": "",
-   "u": ""
+   "u": "",
+   "i": "Grocery shopping and stocking, and getting settled in by purchasing and transporting items, including luggage and furniture."
   },
   {
    "id": "br31nfd",
@@ -1104,7 +1201,8 @@
    "n": "Meal Prep Starter",
    "p": 395,
    "f": "",
-   "u": ""
+   "u": "",
+   "i": "5 to 7 prepared meals."
   },
   {
    "id": "b1n5z8c4",
@@ -1112,7 +1210,8 @@
    "n": "Meal Prep Plus",
    "p": 430,
    "f": "",
-   "u": ""
+   "u": "",
+   "i": "8 to 10 prepared meals."
   }
  ],
  "add": [
@@ -1199,11 +1298,15 @@
  "faq": [
   {
    "q": "What is Sereni-Concierge?",
-   "a": "A personal errand and lifestyle concierge service in St. George's, Grenada. We take on everyday tasks, errands, shopping, deliveries, household help, appointments, care coordination and personalized customer requests, so you can focus on what matters and regain control of your time."
+   "a": "A personal errand and lifestyle concierge service in St. George's, Grenada. We take on everyday tasks, errands, shopping, deliveries, household help, appointments, care coordination and personalized customer requests, so you can focus on what matters and regain control of your time. If you need something we do not provide ourselves, we can coordinate it for you."
   },
   {
    "q": "Where do you serve?",
    "a": "We serve St. George's and the surrounding areas. Each area has a small service fee, which your estimate shows. We do not service St. Andrew (including Grenville) or St. Mark. Type your area in the request form and we will confirm."
+  },
+  {
+   "q": "What if you do not offer the service I need?",
+   "a": "Tell us what you need. If we do not provide it ourselves, we can coordinate it for you if you wish. Coordination costs 10% of the vendor's price, and your invoice shows the full amount before you pay."
   },
   {
    "q": "How do I request a service?",
@@ -1242,5 +1345,5 @@
    "a": "Yes. Use the Give the gift of time box on the Home screen, or call us or message us on WhatsApp with who it is for, what you would like and when. We will arrange it with them."
   }
  ],
- "at": "2026-12-01T02:01:09.653Z"
+ "at": "2026-12-01T19:55:26.283Z"
 }
