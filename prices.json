@@ -11,10 +11,20 @@
    "g": "Grocery shopping"
   },
   {
+   "id": "b1x6peqv",
+   "cat": "Grocery & Personal Shopping",
+   "n": "Grocery Shopping - XL 40+ items",
+   "p": 120,
+   "f": "s",
+   "u": "",
+   "i": "Extra Large Grocery Shopping Run.  \nConsisting of heavy items, \nbulk items and / a list of over 40 + items.",
+   "g": "Grocery shopping"
+  },
+  {
    "id": "b1yur8fz",
    "cat": "Grocery & Personal Shopping",
    "n": "Online sourcing only",
-   "p": 120,
+   "p": 60,
    "f": "",
    "u": "",
    "g": "Online shopping"
@@ -1420,5 +1430,5 @@
    "a": "Yes. Use the Give the gift of time box on the Home screen, or call us or message us on WhatsApp with who it is for, what you would like and when. We will arrange it with them."
   }
  ],
- "at": "2026-12-02T16:18:53.856Z"
+ "at": "2026-12-05T21:20:22.985Z"
 }
