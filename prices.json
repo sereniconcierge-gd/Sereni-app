@@ -1316,6 +1316,33 @@
    "u": "",
    "i": "8 to 10 prepared meals.",
    "g": "Meal prep bundles"
+  },
+  {
+   "id": "b1up2tgb",
+   "cat": "Gift Ideas",
+   "n": "Floral arrangement",
+   "p": 0,
+   "f": "m",
+   "u": "",
+   "i": "Flowers arranged and delivered to the person you choose, with a note from you. The price is quoted after you tell us your budget and preferences."
+  },
+  {
+   "id": "b1902pah",
+   "cat": "Gift Ideas",
+   "n": "Gift basket",
+   "p": 0,
+   "f": "m",
+   "u": "",
+   "i": "A gift basket put together and delivered, with a note from you. The price is quoted after you tell us your budget and what to include."
+  },
+  {
+   "id": "b67eyna",
+   "cat": "Gift Ideas",
+   "n": "Picnic setup",
+   "p": 0,
+   "f": "m",
+   "u": "",
+   "i": "A picnic set up and delivered, ready to enjoy. The price is quoted after you tell us the location, the number of people and your preferences."
   }
  ],
  "add": [
@@ -1365,6 +1392,10 @@
   "USC": 2.67,
   "CA": 1.2,
   "GB": 3
+ },
+ "cc": {
+  "t": {},
+  "b": {}
  },
  "hidePay": [
   "Bank Transfer"
@@ -1450,5 +1481,5 @@
    "a": "Yes. Use the Give the gift of time box on the Home screen, or call us or message us on WhatsApp with who it is for, what you would like and when. We will arrange it with them."
   }
  ],
- "at": "2026-12-08T02:01:34.753Z"
+ "at": "2026-12-08T16:24:05.955Z"
 }
