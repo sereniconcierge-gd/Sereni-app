@@ -4,7 +4,7 @@
   {
    "id": "bzwfnc0",
    "cat": "Grocery & Personal Shopping",
-   "n": "Grocery Shopping",
+   "n": "Grocery Shopping - up to 40 items",
    "p": 100,
    "f": "",
    "u": "",
@@ -44,6 +44,15 @@
    "n": "Personal items / gift shopping",
    "p": 120,
    "f": "s",
+   "u": "",
+   "g": "Personal shopping"
+  },
+  {
+   "id": "x1796694545284",
+   "cat": "Grocery & Personal Shopping",
+   "n": "Medication / Pharmacy Run",
+   "p": 60,
+   "f": "",
    "u": "",
    "g": "Personal shopping"
   },
@@ -721,15 +730,6 @@
    "g": "Add-ons"
   },
   {
-   "id": "b3815fb",
-   "cat": "Pickup & Delivery",
-   "n": "Prescription / medication pickup",
-   "p": 50,
-   "f": "",
-   "u": "",
-   "g": "Pickups and deliveries"
-  },
-  {
    "id": "b1wo7ump",
    "cat": "Pickup & Delivery",
    "n": "Meal pickup and delivery",
@@ -1180,6 +1180,26 @@
    "g": "A la carte"
   },
   {
+   "id": "bkkly6u",
+   "cat": "Errand Services",
+   "n": "Vehicle inspection run",
+   "p": 100,
+   "f": "",
+   "u": "/job",
+   "i": "A certified driver collects your vehicle, takes it for inspection, waits for completion and returns it to you. Inspection fees are paid separately at cost.",
+   "g": "Vehicle inspection and servicing assistance"
+  },
+  {
+   "id": "b94m1jk",
+   "cat": "Errand Services",
+   "n": "Vehicle servicing run",
+   "p": 100,
+   "f": "",
+   "u": "/job",
+   "i": "A certified driver collects your vehicle, takes it for servicing, waits for completion and returns it to you. Servicing fees are paid separately at cost.",
+   "g": "Vehicle inspection and servicing assistance"
+  },
+  {
    "id": "b1npsrhb",
    "cat": "Errand Services",
    "n": "Ministry Errand",
@@ -1430,5 +1450,5 @@
    "a": "Yes. Use the Give the gift of time box on the Home screen, or call us or message us on WhatsApp with who it is for, what you would like and when. We will arrange it with them."
   }
  ],
- "at": "2026-12-05T21:20:22.985Z"
+ "at": "2026-12-08T02:01:34.753Z"
 }
