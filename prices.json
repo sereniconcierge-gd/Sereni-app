@@ -1347,6 +1347,12 @@
  ],
  "add": [
   {
+   "i": 2,
+   "n": "Packing-away services",
+   "p": 50,
+   "u": "/job"
+  },
+  {
    "i": 8,
    "n": "Same-day service",
    "p": 20,
@@ -1382,9 +1388,29 @@
   "pct": 2.2,
   "cod": 150,
   "areas": {
+   "St. George’s / Town": 1,
+   "Grand Anse": 2,
+   "Willis": 2,
+   "Vendomme": 2,
+   "Grand Mal": 2,
+   "True Blue": 3,
+   "Lance aux Epines": 3,
+   "Calliste": 3,
+   "Morne Rouge": 3,
+   "Happy Hill": 3,
+   "Calivigny": 4,
+   "Westerhall": 4,
+   "Woodlands": 4,
+   "Morne Jaloux": 4,
+   "Egmont": 5,
+   "Mt. Hartman": 5,
+   "St. David’s": 5,
+   "St. Paul’s": 5,
    "New Westerhall": 4,
    "Beaulieu": 1
-  }
+  },
+  "aset": 1,
+  "af": {}
  },
  "rates": {
   "US": 2.67,
@@ -1481,5 +1507,5 @@
    "a": "Yes. Use the Give the gift of time box on the Home screen, or call us or message us on WhatsApp with who it is for, what you would like and when. We will arrange it with them."
   }
  ],
- "at": "2026-12-08T16:24:05.955Z"
+ "at": "2026-12-16T12:37:45.700Z"
 }
